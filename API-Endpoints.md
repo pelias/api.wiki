@@ -6,8 +6,7 @@
   * **lon**: longitude (required)
   * **zoom**: zoom level at which you are viewing the world (optional)
   * **size**: number of results you need (optional, defaults to 10)
-  * **layers**: datasets you want to query upon (optional, defaults to ```poi,admin,address```)
-can be ```poi```, ```admin``` or ```address``` 
+  * **layers**: datasets you want to query upon (optional, defaults to ```poi,admin,address```). It can be ```poi```, ```admin``` or ```address``` 
     * ```poi``` expands internally to ```geoname```, ```osmnode```, ```osmway``` 
     * ```admin``` expands to ```admin0```, ```admin1```, ```admin2```, ```neighborhood```
     * ```address``` expands to ```osmaddress```, ```openaddresses```
