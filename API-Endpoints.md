@@ -8,7 +8,7 @@
   * **size**: number of results you need (optional, defaults to 10)
   * **layers**: datasets you want to query upon (optional, defaults to ```poi,admin,address```). It can be ```poi```, ```admin``` or ```address``` 
     * ```poi``` expands internally to ```geoname```, ```osmnode```, ```osmway``` 
-    * ```admin``` expands to ```admin0```, ```admin1```, ```admin2```, ```neighborhood```
+    * ```admin``` expands to ```admin0```, ```admin1```, ```admin2```, ```neighborhood```, ```locality```, ```local_admin```
     * ```address``` expands to ```osmaddress```, ```openaddresses```
     * or it can also be specific to one particular dataset for example: ```geoname```
 * Lat/Lon is **required** currently because of this [open issue](https://github.com/elasticsearch/elasticsearch/issues/6444)
