@@ -6,7 +6,7 @@
 
 - [ ] Lock down `__BETA__` and deploy it as-is until shutdown
   - [ ] `__BETA__` should be deployed against the existing ES cluster and we will hold off on schema changes that are not backwards compatible, until the deprecated service has been shut down
-  - [ ] All non-sem-ver (`pelias.mapzen.com/search` vs `pelias.mapzen.com/v1.0/search`) requests will be proxied to the `__BETA__` service via the new `v1` service
+  - [ ] All non-sem-ver (`pelias.mapzen.com/search` vs `pelias.mapzen.com/v1/search`) requests will be proxied to the `__BETA__` service via the new `v1` service
 
 - [ ] Implement v1 features/updates
   - [ ] Create feature branches per issue
