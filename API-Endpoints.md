@@ -1,1 +1,1 @@
-[See the documentation](https://github.com/pelias/api/blob/master/DOCS.md).
+[See the documentation](https://github.com/pelias/api/blob/master/public/apiDoc.md).
