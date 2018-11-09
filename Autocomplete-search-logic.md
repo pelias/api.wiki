@@ -35,7 +35,7 @@ This approach suffers poor performance, and also tends to have a lot of 'jitter'
 
 ### hybrid
 
-the `hybrid` approach was something we added about around 2015, this behaviour considers the last token **incomplete** but any subsequent tokens as **complete**
+the `hybrid` approach was something we added about around 2015, this behaviour considers the last token **incomplete** but any prior tokens as **complete**
 
 the issues with this approach are that it can be difficult to control the balance between exact matches and partial matches. In particular, it's difficult to handle the case where the user has finished typing but we don't know it.
 
