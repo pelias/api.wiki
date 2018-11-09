@@ -41,6 +41,6 @@ the issues with this approach are that it can be difficult to control the balanc
 
 `has(D) OR has(Street*)`
 
-in Pelias this can be accomplished by querying the `phrase.default` index for the first token and the `name.default` index for the last token.
+in Pelias this can be accomplished by querying the `name.default` index for the last token and the `phrase.default` index for all prior tokens (using a phrase match query and optional slop).
 
 the original pull request to support hybrid is here: https://github.com/pelias/api/pull/529
