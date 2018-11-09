@@ -29,6 +29,8 @@ A contrived example is a query such as 'D Street' matching a huge amount of hits
 
 `has(D*) OR has(Street*)`
 
+A less contrived example is searching "Clay Av" and getting results for "Clayton Avenue".
+
 in Pelias this can be accomplished by querying the `name.default` index.
 
 This approach suffers poor performance, and also tends to have a lot of 'jitter' due to the large set of hits being rescored on each keypress.
