@@ -11,6 +11,8 @@ the `strict` matching considers every token as **complete**.
 
 `has(D) OR has(Street)`
 
+in Pelias this can be accomplished by querying the `phrase.default` index.
+
 the issue with strict is that it overly penalizes partially matching tokens in favour of exact matches, this is particularly evident with single-tokens inputs.
 
 example: http://photon.komoot.de/
@@ -27,6 +29,8 @@ A contrived example is a query such as 'D Street' matching a huge amount of hits
 
 `has(D*) OR has(Street*)`
 
+in Pelias this can be accomplished by querying the `name.default` index.
+
 This approach suffers poor performance, and also tends to have a lot of 'jitter' due to the large set of hits being rescored on each keypress.
 
 ### hybrid
@@ -36,5 +40,7 @@ the `hybrid` approach was something we added about around 2015, this behaviour c
 the issues with this approach are that it can be difficult to control the balance between exact matches and partial matches. In particular, it's difficult to handle the case where the user has finished typing but we don't know it.
 
 `has(D) OR has(Street*)`
+
+in Pelias this can be accomplished by querying the `phrase.default` index for the first token and the `name.default` index for the last token.
 
 the original pull request to support hybrid is here: https://github.com/pelias/api/pull/529
